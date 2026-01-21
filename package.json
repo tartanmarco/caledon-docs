@@ -1,0 +1,15 @@
+{
+  "name": "caledon-framework-docs",
+  "private": true,
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
+    "gray-matter": "^4.0.3",
+    "js-beautify": "^1.15.4",
+    "nunjucks": "^3.2.4"
+  }
+}

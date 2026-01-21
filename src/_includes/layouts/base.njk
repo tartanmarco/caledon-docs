@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ title }} | {{ site.title }}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="/css/prism.css">
+  <link rel="stylesheet" href="/css/caledon.css">
+  <link rel="stylesheet" href="/css/docs.css">
+</head>
+<body>
+    <div class="docs-shell">
+        <header class="docs-topbar">
+            <div class="docs-topbar__inner">
+                <a class="brand" href="/">
+                    <img src="/assets/images/caledon-logo.png" alt="Caledon" width="120" height="32">
+                    <span class="visuallyhidden">Caledon</span>
+                </a>
+                {% include "components/navigation.njk" %}
+            </div>
+        </header>
+        <div class="docs-main">
+            <main class="docs-content">
+                {{ content | safe }}
+            </main>
+        </div>
+    </div>
+</body>
+</html>

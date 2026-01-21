@@ -1,0 +1,10 @@
+{
+  "title": "My CSS Framework",
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "Base", "url": "/base/" },
+    { "label": "Layout", "url": "/layout/" },
+    { "label": "Components", "url": "/components/" },
+    { "label": "Utilities", "url": "/utilities/" }
+  ]
+}

@@ -1,0 +1,17 @@
+<nav class="site-nav" aria-label="Primary">
+  <ul class="site-nav__list">
+    {% for item in site.nav %}
+      <li class="site-nav__item">
+        <a
+          class="site-nav__link"
+          href="{{ item.url }}"
+          {% if page and page.url and (page.url == item.url or page.url == item.url ~ "index.html") %}
+            aria-current="page"
+          {% endif %}
+        >
+          {{ item.label }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

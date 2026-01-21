@@ -1,0 +1,10 @@
+{
+  "spacing": {
+    "description": "Margin and padding utilities",
+    "classes": [
+      ".m-0",
+      ".m-1",
+      ".p-1"
+    ]
+  }
+}
